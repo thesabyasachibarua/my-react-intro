@@ -1,3 +1,4 @@
+// conditional rendering 1
 export default function ToDo({task,isDone,time = 0}){
 
     if(isDone === true){
@@ -7,3 +8,5 @@ export default function ToDo({task,isDone,time = 0}){
         return <li>Pending Task: {task} Duration: {time}</li>
     }
 }
+
+// 
